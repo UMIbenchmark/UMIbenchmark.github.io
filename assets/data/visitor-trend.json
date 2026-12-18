@@ -1,18 +1,10 @@
 {
-  "allTimeTotal": 435,
-  "total": 60,
+  "allTimeTotal": 438,
+  "total": 59,
   "days": [
     {
-      "date": "2026-11-17",
-      "visits": 3
-    },
-    {
-      "date": "2026-11-18",
-      "visits": 0
-    },
-    {
       "date": "2026-11-19",
-      "visits": 3
+      "visits": 2
     },
     {
       "date": "2026-11-20",
@@ -121,7 +113,15 @@
     {
       "date": "2026-12-16",
       "visits": 3
+    },
+    {
+      "date": "2026-12-17",
+      "visits": 3
+    },
+    {
+      "date": "2026-12-18",
+      "visits": 0
     }
   ],
-  "updatedAt": "2026-12-16T12:24:53Z"
+  "updatedAt": "2026-12-18T06:35:58Z"
 }
