@@ -1,19 +1,7 @@
 {
-  "allTimeTotal": 447,
-  "total": 60,
+  "allTimeTotal": 452,
+  "total": 55,
   "days": [
-    {
-      "date": "2026-11-24",
-      "visits": 2
-    },
-    {
-      "date": "2026-11-25",
-      "visits": 3
-    },
-    {
-      "date": "2026-11-26",
-      "visits": 5
-    },
     {
       "date": "2026-11-27",
       "visits": 1
@@ -121,7 +109,19 @@
     {
       "date": "2026-12-23",
       "visits": 1
+    },
+    {
+      "date": "2026-12-24",
+      "visits": 3
+    },
+    {
+      "date": "2026-12-25",
+      "visits": 1
+    },
+    {
+      "date": "2026-12-26",
+      "visits": 1
     }
   ],
-  "updatedAt": "2026-12-23T07:15:34Z"
+  "updatedAt": "2026-12-26T07:16:41Z"
 }
